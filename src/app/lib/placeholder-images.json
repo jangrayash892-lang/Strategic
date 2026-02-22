@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "tata-logo",
+      "description": "Tata Motors Corporate Logo",
+      "imageUrl": "https://picsum.photos/seed/tata1/200/100",
+      "imageHint": "automotive logo"
+    },
+    {
+      "id": "ceo-avatar",
+      "description": "Executive Avatar",
+      "imageUrl": "https://picsum.photos/seed/ceo/100/100",
+      "imageHint": "professional man"
+    }
+  ]
+}
